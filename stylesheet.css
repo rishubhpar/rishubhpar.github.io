@@ -256,7 +256,7 @@ strong {
   display: flex;
   gap: 50px;
   margin-bottom: 30px;
-  align-items: stretch;
+  align-items: flex-start;
 }
 
 .about-text {
@@ -325,17 +325,10 @@ strong {
   background: var(--bg-secondary);
 }
 
-@media (min-width: 769px) {
-  .profile-container {
-    aspect-ratio: auto;
-    height: 100%;
-  }
-}
-
 .profile-photo {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 /* ================================
