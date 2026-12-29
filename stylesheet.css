@@ -256,7 +256,7 @@ strong {
   display: flex;
   gap: 50px;
   margin-bottom: 30px;
-  align-items: flex-start;
+  align-items: stretch;
 }
 
 .about-text {
@@ -312,8 +312,7 @@ strong {
 
 .about-image {
   flex-shrink: 0;
-  width: 300px;
-  padding-top: 80px;
+  width: 280px;
 }
 
 .profile-container {
@@ -324,6 +323,13 @@ strong {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
   position: relative;
   background: var(--bg-secondary);
+}
+
+@media (min-width: 769px) {
+  .profile-container {
+    aspect-ratio: auto;
+    height: 100%;
+  }
 }
 
 .profile-photo {
